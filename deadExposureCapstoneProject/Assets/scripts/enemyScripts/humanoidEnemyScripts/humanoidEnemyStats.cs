@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class humanoidEnemyStats : MonoBehaviour
 {
+    //not being used.
     public int enemyHP = 100;
 
     void Start()

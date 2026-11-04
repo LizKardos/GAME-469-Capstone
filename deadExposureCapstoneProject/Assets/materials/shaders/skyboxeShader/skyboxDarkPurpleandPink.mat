@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-287139684933106217
+--- !u!114 &-1551704013317206668
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: skyboxDarkBlue
+  m_Name: skyboxDarkPurpleandPink
   m_Shader: {fileID: -6465566751694194690, guid: 06a1a20b636baaf4d947a3ed70ce79b0, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -53,6 +53,6 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
-    - _bottomColor: {r: 0.05352942, g: 0.06545884, b: 0.15294118, a: 0}
-    - _topColor: {r: 0.06247772, g: 0.1330914, b: 0.24528301, a: 0}
+    - _bottomColor: {r: 0.12647061, g: 0.07352942, b: 0.15, a: 0}
+    - _topColor: {r: 0.123779185, g: 0.05098039, b: 0.2, a: 0}
   m_BuildTextureStacks: []

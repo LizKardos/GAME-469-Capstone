@@ -8,7 +8,8 @@ public class humanoidEnemyMaterialChange : MonoBehaviour
     public SkinnedMeshRenderer skinMeshRenderer;
 
     //Other scripts
-    public humanoidAIMovement humnanAIMovement;
+    //public humanoidAIMovement humnanAIMovement;
+    public humanoidAIMovementRaycastVersion2 humanoidAIMovementRaycastVersion2;
 
     void Start()
     {
@@ -23,12 +24,12 @@ public class humanoidEnemyMaterialChange : MonoBehaviour
 
     public void switchMaterials()
     {
-        if (humnanAIMovement.isAggro == true)
+        if (humanoidAIMovementRaycastVersion2.isAggro == true)
         {
             skinMeshRenderer.sharedMaterial = aggroMaterial;
 
         }
-        else if (humnanAIMovement.isAggro == false)
+        else if (humanoidAIMovementRaycastVersion2.isAggro == false)
         {
             skinMeshRenderer.sharedMaterial = baseMaterial;
         } 

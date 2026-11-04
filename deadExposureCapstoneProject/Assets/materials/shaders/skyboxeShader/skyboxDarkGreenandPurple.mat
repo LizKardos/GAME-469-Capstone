@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: skyboxDarkGreen
+  m_Name: skyboxDarkGreenandPurple
   m_Shader: {fileID: -6465566751694194690, guid: 06a1a20b636baaf4d947a3ed70ce79b0, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -40,8 +40,8 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
-    - _bottomColor: {r: 0.05490196, g: 0.15294118, b: 0.1340435, a: 0}
-    - _topColor: {r: 0.05, g: 0.2, b: 0.09285716, a: 0}
+    - _bottomColor: {r: 0.07450981, g: 0.14901961, b: 0.07648684, a: 0}
+    - _topColor: {r: 0.06842106, g: 0.05263157, b: 0.2, a: 0}
   m_BuildTextureStacks: []
 --- !u!114 &3354947096075944944
 MonoBehaviour:
