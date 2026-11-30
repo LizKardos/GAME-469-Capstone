@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|c:\\users\\lizka\\onedrive\\desktop\\kardosquinnriosadegbesan_capstone\\assets\\ghosts\\scripts\\ghostfearmeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|solutionrelative:assets\\ghosts\\scripts\\ghostfearmeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|c:\\users\\lizka\\onedrive\\desktop\\kardosquinnriosadegbesan_capstone\\assets\\ghosts\\scripts\\ghosthealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|solutionrelative:assets\\ghosts\\scripts\\ghosthealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\assets\\camera\\scripts\\ingamecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|solutionrelative:assets\\camera\\scripts\\ingamecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|c:\\users\\lizka\\onedrive\\desktop\\kardosquinnriosadegbesan_capstone\\assets\\scripts\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameovermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|c:\\users\\lizka\\onedrive\\desktop\\kardosquinnriosadegbesan_capstone\\assets\\ghosts\\scripts\\ghostfollowplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1643FE46-2A32-8C7C-0B2F-BA6C4BD0676E}|Assembly-CSharp.csproj|solutionrelative:assets\\ghosts\\scripts\\ghostfollowplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GhostHealth.cs",
+              "DocumentMoniker": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Ghosts\\Scripts\\GhostHealth.cs",
+              "ToolTip": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostHealth.cs",
+              "RelativeToolTip": "Assets\\Ghosts\\Scripts\\GhostHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T00:35:26.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GhostFearMeter.cs",
+              "DocumentMoniker": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostFearMeter.cs",
+              "RelativeDocumentMoniker": "Assets\\Ghosts\\Scripts\\GhostFearMeter.cs",
+              "ToolTip": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostFearMeter.cs",
+              "RelativeToolTip": "Assets\\Ghosts\\Scripts\\GhostFearMeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T23:33:08.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameOverManager.cs",
+              "DocumentMoniker": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Scripts\\GameOverManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameOverManager.cs",
+              "ToolTip": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Scripts\\GameOverManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameOverManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T23:17:31.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InGameCamera.cs",
+              "DocumentMoniker": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Camera\\Scripts\\InGameCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Camera\\Scripts\\InGameCamera.cs",
+              "ToolTip": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Camera\\Scripts\\InGameCamera.cs",
+              "RelativeToolTip": "Assets\\Camera\\Scripts\\InGameCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T14:50:31.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GhostFollowPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostFollowPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Ghosts\\Scripts\\GhostFollowPlayer.cs",
+              "ToolTip": "C:\\Users\\lizka\\OneDrive\\Desktop\\KardosQuinnRiosAdegbesan_Capstone\\Assets\\Ghosts\\Scripts\\GhostFollowPlayer.cs",
+              "RelativeToolTip": "Assets\\Ghosts\\Scripts\\GhostFollowPlayer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T21:51:27.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
