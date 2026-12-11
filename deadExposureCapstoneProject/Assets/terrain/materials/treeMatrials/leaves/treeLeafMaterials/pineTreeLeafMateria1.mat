@@ -47,13 +47,15 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _UVGradient: 2.5
     - _gradientHeight: 50
-    - _windDensity: 0.05
-    - _windStrength: 2
+    - _windStrength: 0.25
     m_Colors:
     - _darkColor: {r: 0.06274508, g: 0.25098038, b: 0.11764706, a: 0}
-    - _lightColor: {r: 0.28086555, g: 0.4716981, b: 0.12370946, a: 0}
-    - _windMovement: {r: 2, g: 5, b: 0, a: 0}
+    - _highColor: {r: 0.35686275, g: 0.6, b: 0.50045854, a: 1}
+    - _lightColor: {r: 0.46666664, g: 0.6, b: 0.35686278, a: 0}
+    - _lowColor: {r: 0.0627451, g: 0.13701394, b: 0.2509804, a: 1}
+    - _windMovement: {r: 0, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
 --- !u!114 &9052784062004570471
 MonoBehaviour:

@@ -47,12 +47,15 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _billBoardSize: 0.085
-    - _gradientHeight: 75
+    - _UVGraident: 1
+    - _billBoardSize: 0.075
+    - _gradientHeight: 45
     - _windMovement: 0.075
     m_Colors:
     - _darkColor: {r: 0.062499978, g: 0.24999997, b: 0.11929857, a: 0}
+    - _highColor: {r: 0.7433963, g: 0.7395327, b: 0.24546096, a: 1}
     - _lightColor: {r: 0.46759057, g: 0.6, b: 0.35819998, a: 1}
+    - _lowColor: {r: 0.2830189, g: 0.26983553, b: 0.042185802, a: 1}
   m_BuildTextureStacks: []
 --- !u!114 &9079343374730681934
 MonoBehaviour:
